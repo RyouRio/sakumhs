@@ -1,0 +1,17 @@
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Frontend dependencies & build
+frontend/node_modules/
+frontend/dist/
+
+# Backend build artifacts
+backend/server
+backend/main
+*.exe
+
+# OS / Editor
+.DS_Store
+Thumbs.db
