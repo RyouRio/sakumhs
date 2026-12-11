@@ -2,11 +2,7 @@
 -- Skema Database MySQL: Aplikasi Manajemen Keuangan Mahasiswa (SakuMhs)
 -- ============================================================================
 
-CREATE DATABASE IF NOT EXISTS keuangan_mahasiswa
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
-
-USE keuangan_mahasiswa;
+USE defaultdb;
 
 -- 1. Tabel Pengguna (users)
 CREATE TABLE IF NOT EXISTS users (
