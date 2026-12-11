@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import {
   Plus,
   Wallet,
@@ -46,6 +46,7 @@ const PIE_COLORS = ['#4f46e5', '#06b6d4', '#f59e0b', '#ec4899', '#10b981', '#8b5
 export const DashboardPage: React.FC = () => {
   const { user } = useAuth();
   const { showToast } = useToast();
+  const navigate = useNavigate();
 
   const now = new Date();
   const [month, setMonth] = useState<number>(now.getMonth() + 1);
@@ -375,7 +376,7 @@ export const DashboardPage: React.FC = () => {
               title="Belum ada anggaran"
               description="Tetapkan batas pengeluaran bulanan agar uang sakumu tidak cepat habis."
               actionLabel="Atur Anggaran"
-              onAction={() => (window.location.href = '/anggaran')}
+              onAction={() => navigate('/anggaran')}
             />
           ) : (
             <div className="space-y-4">
